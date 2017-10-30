@@ -1,0 +1,923 @@
+
+
+
+<!DOCTYPE html>
+<html class="scripts-not-loaded" lang="nb">
+<head>
+  <meta charset="utf-8">
+  <title>Responsiv Nettsted</title>
+  <!--[if lte IE 9]> <meta http-equiv=refresh content="0; URL=/ie-9-is-not-supported.html" /> <![endif]-->
+  <link rel="shortcut icon" type="image/x-icon" href="https://instructure-uploads-eu.s3-eu-west-1.amazonaws.com/account_102310000000000001/attachments/642/canvas_ico-01.png?AWSAccessKeyId=AKIAJE5F5SJN3PUW3VNQ&amp;Expires=1959410356&amp;Signature=PwvBhiOrcxN%2BqjbusN62HftG1b4%3D&amp;response-cache-control=Cache-Control%3Amax-age%3D473364000.0%2C%20public&amp;response-expires=473364000.0" />
+  <link rel="apple-touch-icon" href="https://instructure-uploads-eu.s3-eu-west-1.amazonaws.com/account_102310000000000001/attachments/643/canvas_mobile-01.png?AWSAccessKeyId=AKIAJE5F5SJN3PUW3VNQ&amp;Expires=1959410856&amp;Signature=snjIpxsy9OMu3%2FzjKYG%2B%2BeQj%2BtI%3D&amp;response-cache-control=Cache-Control%3Amax-age%3D473364000.0%2C%20public&amp;response-expires=473364000.0" />
+  
+  <link rel="stylesheet" media="all" href="https://du11hjcvx0uqb.cloudfront.net/dist/brandable_css/e5d7d1d323f3faf3a614097984eacb3a/variables-750d72b9d3e5d522f965bf904110c132.css" />
+  <link rel="stylesheet" media="all" href="https://du11hjcvx0uqb.cloudfront.net/dist/brandable_css/new_styles_normal_contrast/bundles/common-688b35b63b.css" />
+  <script>
+//<![CDATA[
+
+!function(){
+  var o,s,v;
+  if (!(window.Promise && Object.assign && Object.values && [].find && [].includes && (o={},s=Symbol(),v={},o[s]=v,o[s]===v) && (function f(){}).bind().name==='bound f')) {
+    s = 's', document.write('<'+s+'cr'+'ipt src="https://du11hjcvx0uqb.cloudfront.net/dist/ie11-polyfill-9524c2cc43.js"></'+s+'c'+'ript>');
+  }
+}();
+      
+//]]>
+</script>
+  <script src="https://du11hjcvx0uqb.cloudfront.net/dist/lato-fontfaceobserver-11a14bc0b6.js" async="async"></script>
+  
+  <meta name="apple-itunes-app" content="app-id=480883488" />
+<link rel="manifest" href="/web-app-manifest/manifest.json" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4646a5">
+  <link rel="stylesheet" media="all" href="https://du11hjcvx0uqb.cloudfront.net/dist/brandable_css/new_styles_normal_contrast/bundles/assignments-d543b65767.css" />
+<link rel="stylesheet" media="all" href="https://du11hjcvx0uqb.cloudfront.net/dist/brandable_css/new_styles_normal_contrast/bundles/tinymce-6092899b0c.css" />
+<link rel="stylesheet" media="all" href="https://du11hjcvx0uqb.cloudfront.net/dist/brandable_css/new_styles_normal_contrast/bundles/learning_outcomes-869960c7ce.css" />
+  
+  
+  <script>
+    function _earlyClick(e){
+      var c = e.target
+      while (c && c.ownerDocument) {
+        if (c.getAttribute('href') == '#' || c.getAttribute('data-method')) {
+          e.preventDefault()
+          (_earlyClick.clicks = _earlyClick.clicks || []).push(c)
+          break
+        }
+        c = c.parentNode
+      }
+    }
+    document.addEventListener('click', _earlyClick)
+  </script>
+  <script src="https://du11hjcvx0uqb.cloudfront.net/dist/brandable_css/e5d7d1d323f3faf3a614097984eacb3a/variables-750d72b9d3e5d522f965bf904110c132.js" defer="defer"></script>
+  <script src="https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/vendor.bundle-5878ab29b9.js" defer="defer"></script>
+<script src="https://du11hjcvx0uqb.cloudfront.net/dist/timezone/Europe/Copenhagen-9c387c75c2.js" defer="defer"></script>
+<script src="https://du11hjcvx0uqb.cloudfront.net/dist/timezone/nb_NO-82e57cdb6d.js" defer="defer"></script>
+<script src="https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/moment/locale/nb.bundle-29f60b7600.js" defer="defer"></script>
+<script src="https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/appBootstrap.bundle-786735e688.js" defer="defer"></script>
+<script src="https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/common.bundle-c071685753.js" defer="defer"></script>
+<script src="https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/assignment_show.bundle-25a4628a78.js" defer="defer"></script>
+<script src="https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/submit_assignment.bundle-38c8fa2d18.js" defer="defer"></script>
+<script src="https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/edit_rubric.bundle-9fafaf7f64.js" defer="defer"></script>
+</head>
+
+<body class="with-left-side course-menu-expanded with-right-side assignments primary-nav-expanded context-course_10594">
+
+<noscript>
+  <div role="alert" class="ic-flash-static ic-flash-error">
+    <div class="ic-flash__icon" aria-hidden="true">
+      <i class="icon-warning"></i>
+    </div>
+    <h1>JavaScript må være aktivert for å få tilgang til denne siden.</h1>
+  </div>
+</noscript>
+
+
+
+
+
+<ul id="flash_message_holder"></ul>
+<div id="flash_screenreader_holder"></div>
+
+<div id="application" class="ic-app">
+  
+  <header id="header" class="ic-app-header no-print ">
+    <a href="#content" id="skip_navigation_link">Gå til innhold</a>
+      <div role="region" class="ic-app-header__main-navigation" aria-label="Hovednavigasjon">
+        <div class="ic-app-header__logomark-container">
+          <a href="https://usn.instructure.com/" class="ic-app-header__logomark">
+            <span class="screenreader-only">Dashbord</span>
+          </a>
+        </div>
+        <ul id="menu" class="ic-app-header__menu-list">
+            <li class="menu-item ic-app-header__menu-list-item ">
+              <a id="global_nav_profile_link" href="/profile" class="ic-app-header__menu-list-link">
+                <div class="menu-item-icon-container" aria-hidden="true">
+                  <div class="ic-avatar ">
+                    <img src="https://secure.gravatar.com/avatar/a3778e1dcbd6afc0e3d8770a6aa02aac?s=50&amp;d=https%3A%2F%2Fusn.instructure.com%2Fimages%2Fmessages%2Favatar-50.png" alt="Robert Anholt" />
+                  </div>
+                </div>
+                <div class="menu-item__text">
+                  Konto
+                </div>
+              </a>
+            </li>
+          <li class="ic-app-header__menu-list-item ">
+            <a id="global_nav_dashboard_link" href="https://usn.instructure.com/" class="ic-app-header__menu-list-link">
+              <div class="menu-item-icon-container" aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="ic-icon-svg ic-icon-svg--dashboard" version="1.1" x="0" y="0" viewBox="0 0 280 200" enable-background="new 0 0 280 200" xml:space="preserve"><path d="M273.09,180.75H197.47V164.47h62.62A122.16,122.16,0,1,0,17.85,142a124,124,0,0,0,2,22.51H90.18v16.29H6.89l-1.5-6.22A138.51,138.51,0,0,1,1.57,142C1.57,65.64,63.67,3.53,140,3.53S278.43,65.64,278.43,142a137.67,137.67,0,0,1-3.84,32.57ZM66.49,87.63,50.24,71.38,61.75,59.86,78,76.12Zm147,0L202,76.12l16.25-16.25,11.51,11.51ZM131.85,53.82v-23h16.29v23Zm15.63,142.3a31.71,31.71,0,0,1-28-16.81c-6.4-12.08-15.73-72.29-17.54-84.25a8.15,8.15,0,0,1,13.58-7.2c8.88,8.21,53.48,49.72,59.88,61.81a31.61,31.61,0,0,1-27.9,46.45ZM121.81,116.2c4.17,24.56,9.23,50.21,12,55.49A15.35,15.35,0,1,0,161,157.3C158.18,152,139.79,133.44,121.81,116.2Z" /></svg>
+
+              </div>
+              <div class="menu-item__text">Dashbord</div>
+            </a>
+          </li>
+          <li class="menu-item ic-app-header__menu-list-item ic-app-header__menu-list-item--active">
+            <a id="global_nav_courses_link" href="/courses" class="ic-app-header__menu-list-link">
+              <div class="menu-item-icon-container" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" class="ic-icon-svg ic-icon-svg--courses" version="1.1" x="0" y="0" viewBox="0 0 280 259" enable-background="new 0 0 280 259" xml:space="preserve"><path d="M73.31,198c-11.93,0-22.22,8-24,18.73a26.67,26.67,0,0,0-.3,3.63v.3a22,22,0,0,0,5.44,14.65,22.47,22.47,0,0,0,17.22,8H200V228.19h-134V213.08H200V198Zm21-105.74h90.64V62H94.3ZM79.19,107.34V46.92H200v60.42Zm7.55,30.21V122.45H192.49v15.11ZM71.65,16.71A22.72,22.72,0,0,0,49,39.36V190.88a41.12,41.12,0,0,1,24.32-8h157V16.71ZM33.88,39.36A37.78,37.78,0,0,1,71.65,1.6H245.36V198H215.15v45.32h22.66V258.4H71.65a37.85,37.85,0,0,1-37.76-37.76Z"/></svg>
+
+              </div>
+              <div class="menu-item__text">
+                Emner
+              </div>
+            </a>
+          </li>
+            <li class="menu-item ic-app-header__menu-list-item ">
+              <a id="global_nav_groups_link" href="/groups" class="ic-app-header__menu-list-link">
+                <div class="menu-item-icon-container" aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" class="ic-icon-svg ic-icon-svg--groups" viewBox="0 0 200 135"><path d="M134.5 129.4c0-1.1 0-19.8-6.2-31.1-4.5-8.5-16.4-12.4-35-19.2-1.7-.6-3.4-1.1-5.1-1.7v-8.5c5.6-5.1 8.5-12.4 8.5-20.3V29.4C96.6 13 83.6 0 67.2 0S37.9 13 37.9 29.4v19.2c0 7.3 3.4 14.7 8.5 20.3v8.5c-1.7.6-3.4 1.1-5.1 1.7-18.6 6.2-30.5 10.7-35 19.2C0 109.6 0 128.8 0 129.4c0 3.4 2.3 5.6 5.6 5.6h123.7c3.5 0 5.7-2.3 5.2-5.6zm-123.2-5.7c.6-5.6 1.7-14.7 3.4-19.8C17 98.8 30 94.3 43.5 89.8c2.8-1.1 5.6-2.3 9-3.4 2.3-.6 4-2.8 4-5.1V66.7c0-1.7-.6-3.4-1.7-4.5-4-3.4-6.2-8.5-6.2-13.6V29.4c0-10.2 7.9-18.1 18.1-18.1s18.1 7.9 18.1 18.1v19.2c0 5.1-2.3 10.2-6.2 13.6-1.1 1.1-1.7 2.8-1.7 4.5v14.7c0 2.3 1.7 4.5 4 5.1 2.8 1.1 6.2 2.3 9 3.4 13.6 5.1 26.6 9.6 28.8 14.1 2.8 5.1 4 13.6 4.5 19.8H11.3zM196 79.1c-2.8-6.2-11.3-9.6-22.6-13.6l-1.7-.6v-3.4c4.5-4 6.8-9.6 6.8-15.8V35c0-12.4-9.6-22-22-22s-22 10.2-22 22v10.7c0 6.2 2.3 11.9 6.8 15.8V65l-1.7.6c-7.3 2.8-13 4.5-16.9 7.3-1.7 1.1-2.3 2.8-2.3 5.1.6 1.7 1.7 3.4 3.4 4.5 7.9 4 12.4 7.3 14.1 10.7 2.3 4.5 4 10.2 5.1 18.1.6 2.3 2.8 4.5 5.6 4.5h45.8c3.4 0 5.6-2.8 5.6-5.1 0-3.9 0-24.3-4-31.6zm-42.9 25.4c-1.1-6.8-2.8-12.4-5.1-16.9-1.7-4-5.1-6.8-9.6-10.2 1.7-1.1 3.4-1.7 5.1-2.3l5.6-2.3c1.7-.6 3.4-2.8 3.4-5.1v-9.6c0-1.7-.6-3.4-2.3-4.5-2.8-1.7-4.5-5.1-4.5-8.5V34.5c0-6.2 4.5-10.7 10.7-10.7s10.7 5.1 10.7 10.7v10.7c0 3.4-1.7 6.2-4.5 8.5-1.1 1.1-2.3 2.8-2.3 4.5v10.2c0 2.3 1.1 4.5 3.4 5.1l5.6 2.3c6.8 2.3 15.3 5.6 16.4 7.9 1.7 2.8 2.8 12.4 2.8 20.9h-35.4z"/></svg>
+
+                </div>
+                <div class="menu-item__text">
+                  Grupper
+                </div>
+              </a>
+            </li>
+          <li class="menu-item ic-app-header__menu-list-item ">
+            <a id="global_nav_calendar_link" href="/calendar" class="ic-app-header__menu-list-link">
+              <div class="menu-item-icon-container" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" class="ic-icon-svg ic-icon-svg--calendar" version="1.1" x="0" y="0" viewBox="0 0 280 280" enable-background="new 0 0 280 280" xml:space="preserve"><path d="M197.07,213.38h16.31V197.07H197.07Zm-16.31,16.31V180.76h48.92v48.92Zm-48.92-16.31h16.31V197.07H131.85Zm-16.31,16.31V180.76h48.92v48.92ZM66.62,213.38H82.93V197.07H66.62ZM50.32,229.68V180.76H99.24v48.92Zm146.75-81.53h16.31V131.85H197.07Zm-16.31,16.31V115.54h48.92v48.92Zm-48.92-16.31h16.31V131.85H131.85Zm-16.31,16.31V115.54h48.92v48.92ZM66.62,148.15H82.93V131.85H66.62ZM50.32,164.46V115.54H99.24v48.92ZM34,262.29H246V82.93H34ZM246,66.62V42.16A8.17,8.17,0,0,0,237.84,34H213.38v8.15a8.15,8.15,0,1,1-16.31,0V34H82.93v8.15a8.15,8.15,0,0,1-16.31,0V34H42.16A8.17,8.17,0,0,0,34,42.16V66.62Zm-8.15-48.92a24.49,24.49,0,0,1,24.46,24.46V278.6H17.71V42.16A24.49,24.49,0,0,1,42.16,17.71H66.62V9.55a8.15,8.15,0,0,1,16.31,0v8.15H197.07V9.55a8.15,8.15,0,1,1,16.31,0v8.15Z"/></svg>
+
+              </div>
+              <div class="menu-item__text">
+                Kalender
+              </div>
+            </a>
+          </li>
+          <li class="menu-item ic-app-header__menu-list-item ">
+            <a id="global_nav_conversations_link" href="/conversations" class="ic-app-header__menu-list-link">
+              <div class="menu-item-icon-container" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" class="ic-icon-svg ic-icon-svg--inbox" version="1.1" x="0" y="0" viewBox="0 0 280 280" enable-background="new 0 0 280 280" xml:space="preserve"><path d="M91.72,120.75h96.56V104.65H91.72Zm0,48.28h80.47V152.94H91.72Zm0-96.56h80.47V56.37H91.72Zm160.94,34.88H228.52V10.78h-177v96.56H27.34A24.17,24.17,0,0,0,3.2,131.48V244.14a24.17,24.17,0,0,0,24.14,24.14H252.66a24.17,24.17,0,0,0,24.14-24.14V131.48A24.17,24.17,0,0,0,252.66,107.34Zm0,16.09a8.06,8.06,0,0,1,8,8v51.77l-32.19,19.31V123.44ZM67.58,203.91v-177H212.42v177ZM27.34,123.44H51.48v79.13L19.29,183.26V131.48A8.06,8.06,0,0,1,27.34,123.44ZM252.66,252.19H27.34a8.06,8.06,0,0,1-8-8V202l30,18H230.75l30-18v42.12A8.06,8.06,0,0,1,252.66,252.19Z"/></svg>
+
+                <span class="menu-item__badge" style="display: none">0</span>
+              </div>
+              <div class="menu-item__text">
+                Innboks
+              </div>
+            </a>
+          </li>
+            
+
+
+          <li class="ic-app-header__menu-list-item">
+           <a id="global_nav_help_link" class="ic-app-header__menu-list-link" data-track-category="help system" data-track-label="help button" href="http://help.instructure.com/">
+              <div class="menu-item-icon-container" role="presentation">
+                <svg xmlns="http://www.w3.org/2000/svg" class="ic-icon-svg menu-item__icon svg-icon-help" version="1.1" x="0" y="0" viewBox="0 0 200 200" enable-background="new 0 0 200 200" xml:space="preserve" fill="currentColor"><path d="M100,127.88A11.15,11.15,0,1,0,111.16,139,11.16,11.16,0,0,0,100,127.88Zm8.82-88.08a33.19,33.19,0,0,1,23.5,23.5,33.54,33.54,0,0,1-24,41.23,3.4,3.4,0,0,0-2.74,3.15v9.06H94.42v-9.06a14.57,14.57,0,0,1,11.13-14,22.43,22.43,0,0,0,13.66-10.27,22.73,22.73,0,0,0,2.31-17.37A21.92,21.92,0,0,0,106,50.59a22.67,22.67,0,0,0-19.68,3.88,22.18,22.18,0,0,0-8.65,17.64H66.54a33.25,33.25,0,0,1,13-26.47A33.72,33.72,0,0,1,108.82,39.8ZM100,5.2A94.8,94.8,0,1,0,194.8,100,94.91,94.91,0,0,0,100,5.2m0,178.45A83.65,83.65,0,1,1,183.65,100,83.73,83.73,0,0,1,100,183.65" transform="translate(-5.2 -5.2)"/></svg>
+
+              </div>
+              <div class="menu-item__text">
+                Help
+              </div>
+</a>          </li>
+        </ul>
+      </div>
+      <div class="ic-app-header__secondary-navigation">
+        <ul class="ic-app-header__menu-list">
+          <li class="menu-item ic-app-header__menu-list-item">
+            <button
+              id="primaryNavToggle"
+              class="ic-app-header__menu-list-link ic-app-header__menu-list-link--nav-toggle"
+              aria-label="
+                Minimer global navigering"
+              title="
+                Minimer global navigering"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" class="ic-icon-svg ic-icon-svg--navtoggle" version="1.1" x="0" y="0" width="40" height="32" viewBox="0 0 40 32" xml:space="preserve">
+  <path d="M39.5,30.28V2.48H37.18v27.8Zm-4.93-13.9L22.17,4,20.53,5.61l9.61,9.61H.5v2.31H30.14l-9.61,9.61,1.64,1.64Z"/>
+</svg>
+
+            </button>
+          </li>
+        </ul>
+      </div>
+    <div id="global_nav_tray_container"></div>
+  </header>
+
+
+  <div id="instructure_ajax_error_box">
+    <div style="text-align: right; background-color: #fff;"><a href="#" class="close_instructure_ajax_error_box_link">Lukk</a></div>
+    <iframe id="instructure_ajax_error_result" src="about:blank" style="border: 0;" title="Avvik"></iframe>
+  </div>
+
+  
+
+  <div id="wrapper" class="ic-Layout-wrapper">
+      <div class="ic-app-nav-toggle-and-crumbs no-print">
+          <button type="button" id="courseMenuToggle" class="Button Button--link ic-app-course-nav-toggle" aria-live="polite" aria-label="Skjul menyen for emnernavigering" title="Skjul menyen for emnernavigering">
+            <i class="icon-hamburger" aria-hidden="true"></i>
+          </button>
+          <div class="ic-app-crumbs">
+        <nav id="breadcrumbs" role="navigation" aria-label="breadcrumbs"><ul><li class="home"><a href="/"><span class="ellipsible">      <i class="icon-home"
+         title="Mitt dashbord">
+        <span class="screenreader-only">Mitt dashbord</span>
+      </i>
+</span></a></li><li><a href="/courses/10594"><span class="ellipsible">WEB1100B-1 17H Web. HCI</span></a></li><li><a href="/courses/10594/assignments"><span class="ellipsible">Oppgaver</span></a></li><li><a href="https://usn.instructure.com/courses/10594/assignments/7381"><span class="ellipsible">Responsiv Nettsted</span></a></li></ul></nav>
+        </div>
+      </div>
+    <div id="main" class="ic-Layout-columns">
+        <div class="ic-Layout-watermark"></div>
+        <div id="left-side"
+          class="ic-app-course-menu list-view"
+          style="display: block"
+          >
+              <span id="section-tabs-header-subtitle" class="ellipsis">2017 HØST</span>
+            <nav role="navigation" aria-label="Emner-navigasjonsmeny"><ul id="section-tabs"><li class="section"><a href="/courses/10594" title="Hjem" class="home">Hjem</a></li><li class="section"><a href="/courses/10594/announcements" title="Kunngjøringer" class="announcements">Kunngjøringer</a></li><li class="section"><a href="/courses/10594/assignments" title="Oppgaver" class="assignments active">Oppgaver</a></li><li class="section"><a href="/courses/10594/discussion_topics" title="Diskusjoner" class="discussions">Diskusjoner</a></li><li class="section"><a href="/courses/10594/grades" title="Karakterer" class="grades">Karakterer</a></li><li class="section"><a href="/courses/10594/users" title="Personer" class="people">Personer</a></li><li class="section"><a href="/courses/10594/wiki" title="Sider" class="pages">Sider</a></li><li class="section"><a href="/courses/10594/files" title="Filer" class="files">Filer</a></li><li class="section"><a href="/courses/10594/assignments/syllabus" title="Kursoversikt" class="syllabus">Kursoversikt</a></li><li class="section"><a href="/courses/10594/modules" title="Moduler" class="modules">Moduler</a></li><li class="section"><a href="/courses/10594/conferences" title="Konferanser" class="conferences">Konferanser</a></li><li class="section"><a href="/courses/10594/collaborations" title="Samarbeid" class="collaborations">Samarbeid</a></li><li class="section"><a href="/courses/10594/external_tools/96" title="Office 365" class="context_external_tool_96">Office 365</a></li><li class="section"><a href="/courses/10594/external_tools/103" title="Google Drive" class="context_external_tool_103">Google Drive</a></li><li class="section"><a href="/courses/10594/external_tools/391" title="Chat" class="context_external_tool_391">Chat</a></li><li class="section"><a href="/courses/10594/external_tools/522" title="My Mediasite" class="context_external_tool_522">My Mediasite</a></li><li class="section"><a href="/courses/10594/external_tools/523" title="Mediasite Catalog" class="context_external_tool_523">Mediasite Catalog</a></li></ul></nav>
+        </div>
+      <div id="not_right_side" class="ic-app-main-content">
+        <div id="content-wrapper" class="ic-Layout-contentWrapper">
+            
+
+          <div id="content" class="ic-Layout-contentMain" role="main">
+            
+
+
+
+<div id="assignment_show" class="assignment content_underline_links">
+    <!--Student View-->
+    <div class='assignment-title'>
+      <div class='title-content'>
+        <h1 class="title">
+          Responsiv Nettsted
+        </h1>
+      </div>
+      <div class='assignment-buttons'>
+        <span style="display: inline-block">
+          
+
+        </span>
+        <a role="button" class="Button Button--primary submit_assignment_link " href="#">Lever oppgave</a>
+      </div>
+    </div>
+    <ul class='student-assignment-overview'>
+      <li>
+        <span class='title'>Leveres innen</span>
+        <span class='value'>
+          <span class="date_text">
+                <span class="display_date">Mandag</span> innen 
+                <span class="display_time">23:59</span>
+          </span>
+        </span>
+      </li>
+      <li>
+        <span class='title'>Poeng</span>
+        <span class='value'>10</span>
+      </li>
+        <li>
+          <span class='title'>Må leveres</span>
+          <span class='value'>en filopplasting</span>
+        </li>
+      
+  <li>
+    <span class="title">Tilgjengelig</span>
+    <span class="value">
+        3 okt i 0:00–6 nov i 23:59
+        <span style="font-size: 0.8em;">omtrent 1 måned</span>
+    </span>
+  </li>
+
+      <div class="clear"></div>
+    </ul>
+
+  <div class="clear"></div>
+
+
+  <div class="clear"></div>
+
+  <div class="description user_content student-version"><p><span style="font-size: 14pt;"><strong>Generelle krav </strong></span></p>
+<ul>
+<li>I denne oppgaven skal dere arbeide videre med gruppeoppgave 1. Pass på å rett opp i de tingene dere får tilbakemeldinger på fra gruppeoppgave 1.</li>
+<li>Dere skal skrive all CSS- og Javascript- kode på egenhånd. jQuery er det eneste eksterne kodebiblioteket som er tillatt å bruke. Ikke benytt dere av andre biblioteker enn dette. Begrens dere når det gjelder copy-paste kode (ikke mer enn 10 linjer kode).</li>
+<li>Nettstedet skal kjøres på flere enheter (iPhone, Android osv.) og i flere nettlesere (Internet Explorer 9+, Chrome, og Firefox). Sørg for at nettstedet fungerer slik de skal i de forskjellige nettleserne og på de forskjellige enhetene.</li>
+<li>HTML- og CSS- kode skal valideres, og Javascript-kode skal skrives i henhold til konvensjoner (Skikkelig indentering, beskrivende variabelnavn og tilhørende kommentarer til hva koden gjør)</li>
+</ul>
+<p><span style="font-size: 14pt;"><strong>Responsivt webdesign</strong> </span></p>
+<p>De fleste moderne nettsteder må vises korrekt på både desktop, tablets og mobiler (display modes). Visning for de forskjellige typer enhetene (display modes) trigges basert på skjermstørrelse (viewport). Grensene for de forskjellige display modusene er:</p>
+<ul>
+<li>Desktop: Skjermbredde &gt; 1024px</li>
+<li>Tablet: Skjermbredde mellom 1024px og 641px</li>
+<li>Mobil: Skjermbredde &lt; 641px</li>
+</ul>
+<p><em><strong>Krav 1: </strong></em></p>
+<p>Skriv om nettstedet dere har laget i forrige gruppeoppgave ved hjelp av denne strategien: Progressive enhancement. Bruk passende layout-strategi for de forskjellige display modusene. Sørg også for at nettstedets visning er som dere har tiltenkt og er passende for de forskjellige display modusene og skjermstørrelsene.</p>
+<p><span style="font-size: 14pt;"><strong>Web slider </strong></span></p>
+<p>En slider er brukt for å legge til et slideshow på et nettsted. Dette kan være en attraktiv og interaktiv form for visning av innhold. En slider gjør at eierne av nettstedet kan plassere innhold de ønsker å fremheve i slideshowet, og dette plasseres vanligvis på toppen av nettsiden før hovedinnholdet. En slider gjør at brukere raskt og enkelt får tilgang på informasjon som nettstedets eiere anser som å være viktig for de som besøker siden. Slidere kan kjøre slideshow automatisk uten noen form for handling av brukeren ved å skifte slides etter et fast tidsintervall. De kan også respondere til input fra brukere, eksempelvis sveip på mobil, klikk for å vise neste slide. Man kan også legge knapper eller thumbnails som brukere kan klikke på for å vise en valgt slide i slideren.</p>
+<p>Litt referansemateriale:</p>
+<ul>
+<li>Enkel slider: <a href="https://www.w3schools.com/w3css/w3css_slideshow.asp">https://www.w3schools.com/w3css/w3css_slideshow.asp</a>
+</li>
+<li>Avansert slider: <a href="http://wowslider.com/css-slider-aqua-flip-demo.html%20">http://wowslider.com/css-slider-aqua-flip-demo.html </a>
+</li>
+</ul>
+<p><em><strong>Krav 2:</strong> </em></p>
+<p>Lag en slider for nettstedet deres. Du kan velge å plassere slideren på en av følgende to måter:</p>
+<ul>
+<li>Kombiner slideren med en av deres eksisterende nettsider</li>
+<li>Lage en nytt nettside for slideren</li>
+</ul>
+<p>Slideren skal kun være synlig for Desktop-modus. Dere må med andre ord gjemme/deaktivere den for Tablet- og Mobil- modus.</p>
+<p><span style="font-size: 14pt;"><strong>Geolokasjon </strong></span></p>
+<p>Geolokasjon er prosessen med å identifisere den geografiske lokasjonen til en enhet eller datamaskin. The Geolocation API definerer et høynivå grensesnitt til lokasjonsinformasjon assosiert med den enheten som er vert (host) for implementasjonen, slik som lengde- og breddegrader. W3C Geolocation API er World Wibe Web Consortium (W3C) sitt arbeid med å standardisere et grensesnitt for å ta imot/hente geografisk lokasjonsinformasjon.</p>
+<p>Lesestoff og instruks for implementering:</p>
+<ul>
+<li><a href="https://www.w3.org/TR/geolocation-API/%20">https://www.w3.org/TR/geolocation-API/ </a></li>
+</ul>
+<p><strong><em>Krav 3:</em> </strong></p>
+<p>Skriv deres egen Javascript funksjon for å aksessere Geolocation API-et. Demonstrer bruk av geolokasjon, for eksempel, legg til et kart et passende sted på nettstedet deres.</p>
+<p><span style="font-size: 14pt;"><strong>Deployment package </strong></span></p>
+<p>Nettstedet deres vil bli vist og demonstrert i kurs-portfolioen. Dere må skrive en A4 side i en fil navngitt <em>Readme.txt</em>. Denne filen skal beskrive følgende:</p>
+<ul>
+<li>Prosjektbeskrivelse: Hva slags firma er dette, og hva er tjenesten/produktet de leverer.</li>
+<li>Utviklere: Fullt nav på alle gruppedeltagere</li>
+<li>Web design: Hvordan designet dere nettstedet? Hvilke prinsipper (arbeidsmetodikk) arbeidet dere etter? Hvordan implementerte dere løsningene?</li>
+<li>Teknologi brukt for implementasjon: F.eks Javascript, jQuery, CSS3 og HTML5</li>
+</ul>
+<p>Dere skal også lage et kort videoklipp som introduserer nettstedet deres. Dere må ha med hva nettstedet gjør, og gå gjennom forskjellige deler av den. Med andre ord, hvordan skal nettstedet brukes. Dere er i stand til å lage noe som er mye bedre enn dette:</p>
+<p><a href="https://www.youtube.com/watch?v=A0Pu6coG6ug%20">https://www.youtube.com/watch?v=A0Pu6coG6ug </a></p>
+<p>Maks lengde på videoklippet er 30 sekunder. Last det opp på YouTube og legg inn lenke til klippet i Readme.txt dokumentet.</p>
+<p>Alt materiale (Readme- dokumentet, html-filene, CSS-filene, javascript-filene, bilder og annet materiale) skal komprimeres i en .zip fil. Navngi filen på dette viset: GroupXXl.zip (eksempelvis Gruop06.zip). Det er mulig at dere får redusert karakter dersom dere ikke etterfølger kravene over.</p>
+<p> </p>
+<p><span style="font-size: 14pt;"><strong>Vurderingskriterier </strong></span></p>
+<p>Prosjektet vurderes ut i fra forskjellige kriterier. Utmerket utførelse av punktene under gjør at gruppen vil få maksimal uttelling for de gitte kriteriene.</p>
+<ul>
+<li>Kode er skrevet etter normer (best practices) for de forskjellige språkene.</li>
+<li>Nettstedets visning er som tiltenkt på forskjellige enheter og i forskjellige nettlesere</li>
+<li>Web slider er implementert</li>
+<li>Geolokasjon er implementert</li>
+<li>Web design prinsipper er fulgt</li>
+<li>Deployment package er som beskrevet</li>
+<li>Look and feel</li>
+</ul></div>
+
+
+  <div style="display: none;">
+    <span class="timestamp">1510009140</span>
+    <span class="due_date_string">11/06/2017</span>
+    <span class="due_time_string">11:59pm</span>
+  </div>
+</div>
+
+
+  
+<div style="display: none;" id="submit_assignment" data-context_code="course_10594" data-asset_string="assignment_7381">
+  <div class="content" id="submit_assignment_tabs">
+    <ul>
+        <li><a href="#submit_online_upload_form" class="submit_online_upload_option">Filopplasting</a></li>
+        <li><a href="#submit_google_doc_form" class="submit_online_url_option">Google Doc</a></li>
+        <li><a href="#submit_from_external_tool_form_103"
+          class="external-tool"
+          data-id="103"
+          data-name="Google LTI">Google Drive</a></li>
+        <li><a href="#submit_from_external_tool_form_96"
+          class="external-tool"
+          data-id="96"
+          data-name="Office 365">Office 365</a></li>
+        <li><a href="#submit_from_external_tool_form_228"
+          class="external-tool"
+          data-id="228"
+          data-name="Urkund">Final submission</a></li>
+    </ul>
+    <form id="submit_online_upload_form" class="submit_assignment_form" enctype="multipart/form-data" action="/courses/10594/assignments/7381/submissions" accept-charset="UTF-8" method="post"><input name="utf8" type="hidden" value="&#x2713;" /><input type="hidden" name="authenticity_token" value="jTJ/2v15v8sINa9pnUeVGOd+5ts7iVABtbL6tXgJOv/DGVC3jxD4s0sByTzKHaBylxqTo0HfYmDw06KeDVwDiw==" />
+    <input value="online_upload" type="hidden" name="submission[submission_type]" id="submission_submission_type" />
+    <input value="" id="submission_attachment_ids" type="hidden" name="submission[attachment_ids]" />
+    <table class="formtable" style="width: 100%;">
+      <tr>
+        <td colspan="2">
+          Last opp en fil, eller velg en fil du har lastet opp tidligere.
+            
+  <div style="padding:1em;" class="ui-state-highlight"><img alt="" src="https://du11hjcvx0uqb.cloudfront.net/dist/images/warning-5cfa7d66ae.png" /> Husk at denne innleveringen vil være tellende for alle i din Gruppeoppgave1 gruppe.</div>
+
+        </td>
+      </tr><tr>
+        <td><label id="attachmentLabel" for="attachment_uploaded_data">Fil:</label></td>
+        <td>
+          <a href="#" class="add_another_file_link">
+            <i class="icon-add" aria-hidden="true"></i>
+            Legg til flere filer
+          </a>
+          <div id="submission_attachment_blank" class="submission_attachment" style="display: none;">
+            <input aria-labelledby="attachmentLabel" type="file" name="attachments[-1][uploaded_data]" class="input-file"/>
+            <a href="#" class="remove_attachment_link no-hover" style="display: none;"><i class="icon-end" aria-hidden="true"></i><span class="screenreader-only">fjerne tomt vedlegg</span></a>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td></td>
+        <td style="font-size: 0.8em;">
+        <a href="#" class="toggle_uploaded_files_link">Klikk her for å finne en fil du har lastet opp tidligere</a><br/>
+        <div id="uploaded_files" style="display: none;">
+          
+          
+<ul>
+    <li class="folder  folder folder_26839">
+      <span class="id" style="display: none;">26839</span>
+      <span class="text name">my files</span>
+        
+<ul>
+    <li class="folder  folder folder_54931">
+      <span class="id" style="display: none;">54931</span>
+      <span class="text name">Innleveringer</span>
+        
+<ul>
+    <li class="folder  folder folder_90899">
+      <span class="id" style="display: none;">90899</span>
+      <span class="text name">PRG1000B-1 17H Grunnleggende programmering 1</span>
+        
+<ul>
+    <li class="file  text file_144164">
+      <span class="id" style="display: none;">144164</span>
+      <span class="text name">Oblig4.txt</span>
+    </li>
+</ul>
+
+    </li>
+    <li class="folder  folder folder_54932">
+      <span class="id" style="display: none;">54932</span>
+      <span class="text name">INF1000B-1 17H Informasjonssystemer</span>
+        
+<ul>
+    <li class="file  doc file_67486">
+      <span class="id" style="display: none;">67486</span>
+      <span class="text name">Oblig 1 for Robert Anholt.docx</span>
+    </li>
+    <li class="file  doc file_81198">
+      <span class="id" style="display: none;">81198</span>
+      <span class="text name">Oblig 1 for Robert Anholt-1.docx</span>
+    </li>
+    <li class="file  xls file_120890">
+      <span class="id" style="display: none;">120890</span>
+      <span class="text name">Oblig 2 - Excel - Robert Anholt.xlsx</span>
+    </li>
+    <li class="file  xls file_126918">
+      <span class="id" style="display: none;">126918</span>
+      <span class="text name">Oblig 2 - Excel - Robert Anholt-1.xlsx</span>
+    </li>
+</ul>
+
+    </li>
+</ul>
+
+    </li>
+    <li class="folder  folder folder_26841">
+      <span class="id" style="display: none;">26841</span>
+      <span class="text name">profile pictures</span>
+        
+<ul>
+</ul>
+
+    </li>
+    <li class="folder  folder folder_26840">
+      <span class="id" style="display: none;">26840</span>
+      <span class="text name">conversation attachments</span>
+        
+<ul>
+</ul>
+
+    </li>
+</ul>
+
+    </li>
+</ul>
+
+        </div>
+        </td>
+      </tr>
+      <tr>
+        <td colspan="2">
+          <textarea class="submission_comment_textarea" placeholder="Kommentarer..." title="Tileggskommentarer" name="submission[comment]" id="submission_comment">
+</textarea>
+        </td>
+      </tr>
+      
+<tr>
+  <td colspan="2">
+    <label>
+      <input type="checkbox" name="submission[group_comment]" />
+      Send kommentar til hele gruppen
+    </label>
+  </td>
+</tr>
+
+      <tr>
+        <td colspan="2" class='button-container'>
+          <button type="button" class='cancel_button btn'>Avbryt</button>
+          <button type="submit" class="btn btn-primary" id="submit_file_button">Lever oppgave</button>
+        </td>
+      </tr><tr style="display: none;">
+        <td colspan="2" style="text-align: center;">
+          Sender inn... <img src=""/>
+        </td>
+      </tr>
+    </table>
+</form>
+
+
+    <style>
+    #google_docs_tree li.folder {
+      cursor: pointer;
+    }
+    #google_docs_tree li.file {
+      cursor: pointer;
+      -moz-border-radius: 3px;
+      width: 80%;
+      padding-right: 20px;
+    }
+    #google_docs_tree li.file:hover {
+      background-color: #eee;
+    }
+    ul.instTree li span.active {
+      background: none;
+    }
+    #google_docs_tree li.file.leaf.active {
+      background-color: #ddd;
+    }
+    #google_docs_tree li.file .filename {
+      float: left;
+      max-width: 98%;
+    }
+    #google_docs_tree li.file .popout {
+      float: right;
+    }
+    </style>
+        <div id="submit_google_doc_form">
+          Før du kan sende inn oppgaver direkte fra Google Drive må du autorisere Canvas til å få tilgang til din Google Drive konto:
+          <div style="font-size: 1.1em; text-align: center; margin: 10px;">
+            <a class="btn" href="https://usn.instructure.com/oauth?return_to=https%3A%2F%2Fusn.instructure.com%2Fcourses%2F10594%2Fassignments%2F7381%23submit_google_doc_form&amp;service=google_drive">Autoriser Canvas på Google Drive</a>
+          </div>
+        </div>
+
+
+      <div id="submit_from_external_tool_form_103" style="padding: 5px 5px 0 5px;"></div>
+      <div id="submit_from_external_tool_form_96" style="padding: 5px 5px 0 5px;"></div>
+      <div id="submit_from_external_tool_form_228" style="padding: 5px 5px 0 5px;"></div>
+
+  </div>
+</div>
+
+
+
+
+
+  <div id="rubrics" style="margin-bottom: 10px;">
+    <div style="display: none;" id="rubric_parameters">
+      <input type="hidden" name="rubric_association[association_type]" value="Assignment"/>
+      <input type="hidden" name="rubric_association[association_id]" value="7381"/>
+      <input type="hidden" name="rubric_association[purpose]" value="grading"/>
+    </div>
+    
+<div id="rubric_long_description_dialog" style="display: none;">
+  <div class="description" style="border-bottom: 1px solid #ccc; padding: 5px 0; font-size: 1.2em; font-weight: bold; margin-bottom: 5px;">
+  </div>
+  <div class="editing">
+    <textarea class="long_description" aria-label="Lang Beskrivelse" name="long_description" style="width: 370px;"></textarea>
+    <div class="button-container">
+      <button type="button" class="btn btn button-secondary cancel_button">Avbryt</button>
+      <button type="button" class="btn save_button">Oppdater kommentar</button>
+    </div>
+  </div>
+  <div class="displaying">
+    <div class="long_description">
+    </div>
+  </div>
+</div>
+<div id="rubric_criterion_comments_dialog" style="display: none;">
+  <div
+    class="criterion_description"
+    style="border-bottom: 1px solid #ccc; padding: 5px 0; font-size: 1.2em; font-weight: bold; margin-bottom: 5px;"
+    tabindex="-1"
+  ></div>
+  <div class="editing">
+    <label for="criterion_comments_textarea">
+      Tilleggskommentarer:
+    </label>
+    <textarea
+      id="criterion_comments_textarea"
+      class="criterion_comments"
+      name="criterion_comments"
+      style="width: 370px;"></textarea>
+    <div class="button-container">
+      <button type="button" class="btn btn button-secondary cancel_button">Avbryt</button>
+      <button type="button" class="btn save_button">Oppdater kommentarer</button>
+    </div>
+  </div>
+  <div class="displaying">
+    Tilleggskommentarer:
+    <div class="criterion_comments" style="margin-top: 10px;">
+    </div>
+  </div>
+</div>
+<div id="rubric_rating_dialog" style="display: none;">
+  <div class="description" style="border-bottom: 1px solid #ccc; padding: 5px 0; font-size: 1.2em; font-weight: bold; margin-bottom: 5px;">
+    <span id="edit_rating_form_criterion_description"></span>
+  </div>
+  <div class="editing">
+    <form id="edit_rating_form" class="no-margin-bottom">
+      <div>
+        <div><label id='rating_form_score_label' class="rating_form_label">Vurdering resultat</label></div>
+        <span id='rating_form_max_score_label' hidden>Vurdering maks resultat</span>
+        <input id="points" aria-labelledby="rating_form_score_label" type="text" size="2" name="points" class="no-margin-bottom span1" />
+        <span class="range_rating">til >
+          <input aria-label="Vurder minimum resultat" type="text" size="2" name="min_points" class="no-margin-bottom span1 min_points" placeholder="min"/>
+        </span>poeng
+      </div>
+      <div>
+        <label for="rating_form_title" class="rating_form_label">Vurdering Tittel</label>
+        <input id="rating_form_title" type="text" class="rating_description" style="width: 90%;" name="description"/>
+      </div>
+      <div>
+        <label for="rating_form_description" class="rating_form_label">Vurdering Beskrivelse</label>
+        <textarea id="rating_form_description" rows="4" style="width: 90%;" class="rating_long_description" name="rating_long_description" form="edit_rating_form"></textarea>
+      </div>
+      <div class="button-container">
+        <button type="button" class="btn button-secondary cancel_button">Avbryt</button>
+        <button type="button" class="btn btn-primary save_button ok_button">Oppdaterings Vurdering</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+  </div>
+  
+<div
+  class="rubric_container rubric  "
+  id="default_rubric"
+  style="display: none;"
+  tabindex="0"
+>
+  <div class="screenreader-only"><h2>Rubrikk</h2></div>
+  <div class="rubric_title">
+    <div style="float: right; display: none;" class="links displaying">
+      <a
+        href="/courses/10594/rubrics/%7B%7B%20id%20%7D%7D"
+        class=" edit_rubric_link no-print no-hover"
+        style=""
+        title="Rediger vurderingsveiledning"
+        aria-label="Rediger vurderingsveiledning"
+        role="button"
+      ><i class="icon-edit standalone-icon"></i></a>
+      <a
+        href="https://usn.instructure.com/search/rubrics?q="
+        class="find_rubric_link no-print no-hover"
+        style=""
+        title="Finn en annen vurderingsveiledning"
+        aria-label="Finn en annen vurderingsveiledning"
+        role="button"
+      ><i class="icon-search standalone-icon"></i></a>
+        <a
+          href="/courses/10594/rubric_associations/%7B%7B%20rubric_association_id%20%7D%7D"
+          class="delete_rubric_link no-print no-hover"
+          style=""
+          title="Slett vurderingsveiledning"
+          aria-label="Slett vurderingsveiledning"
+          role="button"
+        ><i class="icon-trash standalone-icon"></i></a>
+      <div style="display: none;">
+        <div class="use_for_grading">&nbsp;</div>
+        <div class="free_form_criterion_comments">&nbsp;</div>
+        <div class="hide_score_total">&nbsp;</div>
+        <div class="rubric_association_id">&nbsp;</div>
+        <div class="user_id">&nbsp;</div>
+        <div class="assessment_type"></div>
+        <a href="/courses/10594/rubric_associations/%7B%7B%20rubric_association_id%20%7D%7D/assessments/%7B%7B%20assessment_id%20%7D%7D" rel="nofollow" class="edit_assessment_link">&nbsp;</a>
+        <a href="/courses/10594/rubrics/%7B%7B%20rubric_id%20%7D%7D" class="edit_rubric_url">&nbsp;</a>
+          <a href="/courses/10594/rubric_associations/%7B%7B%20association_id%20%7D%7D" class="delete_rubric_url">&nbsp;</a>
+      </div>
+    </div>
+    <div style="float: right; font-size: 0.8em; display: none;" class="links displaying locked">
+      <span style="">Kan ikke endre en vurderingsveiledning etter at du har tatt den i bruk.</span>
+        <a href="/courses/10594/rubric_associations/%7B%7B%20association_id%20%7D%7D" class="delete_rubric_url" style="display: none;">&nbsp;</a>
+    </div>
+
+    <div class="editing" style="float: right;">
+      <a href="https://usn.instructure.com/search/rubrics?q=" class="find_rubric_link icon-search" style="" title="Finner eksisterende vurderingsskjemaer">Finn en vurderingsveiledning</a>
+    </div>
+    <div class="editing" style="text-align: left">
+      <label for="rubric-title">Tittel:</label>
+      <input id="rubric-title" type="text" class="no-margin-bottom" name="title" value="En vurderingsveiledning" style="width: 200px;" maxlength="255" aria-label="Tittel:"/>
+      <a href="https://usn.instructure.com/search/rubrics?q=" style="display: none;"><img alt="" src="https://du11hjcvx0uqb.cloudfront.net/dist/images/find-6164443e2a.png" /> Finn vurderingsveiledning</a>
+    </div>
+    <div class="displaying">
+      <span class="title" tabindex="-1">Tittel</span>
+    </div>
+    <div class="has-assessments-warning" style="display: none;">
+      Du har allerede vurdert studenter med denne vurderingsveiledningen. Viktig endringer kan påvirke vurderingsresultatene.
+    </div>
+  </div>
+<table class="rubric_table">
+<caption>
+  <div class="screenreader-only">
+    <span class="title">Tittel</span>
+  </div>
+</caption>
+<thead>
+  <tr>
+    <th scope="col">Kriterier</th>
+    <th scope="col">Vurderinger</th>
+    <th scope="col">Poeng</th>
+  </tr>
+</thead>
+<tbody>
+  
+<tr id="criterion_blank" class="criterion blank  " style="display: none;">
+  <td class="criterion_description hover-container pad-box-micro">
+    <div class="container">
+      <div class="links editing">
+          <a href="#" class="edit_criterion_link"><i class="icon-edit standalone-icon"></i><span class="screenreader-only">Rediger kriterium beskrivelse</span></a>
+        <a href="#" class="delete_criterion_link"><i class="icon-trash standalone-icon"></i><span class="screenreader-only">Slett kriterie rad</span></a>
+      </div>
+      <div class="description_content">
+        <i class="learning_outcome_flag icon-outcomes" aria-hidden="true"></i>
+        <span class="screenreader-only">Dette kriteriet er koblet til et læringsresultat</span>
+        <span class="description criterion_description_value">Beskrivelse av kriterium</span>
+        <span class="learning_outcome_id" style="display: none;"></span>
+        <span class="criterion_id" style="display: none;"></span>
+        <div class="long_description_holder editing empty">
+          <a href="#" class="long_description_link">Vis en lenger beskrivelse</a>
+          <textarea class="long_description" aria-label="Lang Beskrivelse" style="display: none;"></textarea>
+        </div>
+        <div class="hide_when_learning_outcome hidden">
+          <div class="criterion_use_range_div editing">
+            <label>Område
+              <input type="checkbox" class="criterion_use_range" /></label>
+          </div>
+        </div>
+        <div class="threshold">
+          grense:
+          <span class="mastery_points">5</span> poeng
+        </div>
+      </div>
+
+    </div>
+  </td>
+  <td style="padding: 0;">
+      <table class="ratings" style=""><tr>
+          <td id="rating_blank" class="rating edge_rating ">
+          <div class="container">
+              <div class="editing links">
+                <a href="#" class="edit_rating_link"><i class="icon-edit standalone-icon"></i><span class="screenreader-only">Rediger rangeringen</span></a>
+                <a href="#" class="delete_rating_link"><i class="icon-trash standalone-icon" ></i><span class="screenreader-only">Slett fra rangeringen</span></a>
+              </div>
+              <div class="clear"></div>
+            <span class="nobr">
+              <span class="points">5</span>
+              <span class="range_rating" style="display: none;">til ><span class="min_points">0</span></span> poeng
+            </span>
+            <div class="description rating_description_value">Maksimal poengsum</div>
+            <div class="rating_long_description small_description"></div>
+            <span class="rating_id" style="display: none;">blank</span>
+              <div class="editing links add_rating_link">
+                <a href="#" class="add_rating_link_after" aria-label="Legg til vurdering"><i class="icon-add icon-Solid"></i></a>
+              </div>
+          </div>
+          </td>
+          <td id="rating_blank_2" class="rating edge_rating infinitesimal">
+          <div class="container">
+              <div class="editing links">
+                <a href="#" class="edit_rating_link"><i class="icon-edit standalone-icon"></i><span class="screenreader-only">Rediger rangeringen</span></a>
+                <a href="#" class="delete_rating_link"><i class="icon-trash standalone-icon" ></i><span class="screenreader-only">Slett fra rangeringen</span></a>
+              </div>
+              <div class="clear"></div>
+            <span class="nobr">
+              <span class="points">0</span>
+              <span class="range_rating" style="display: none;">til ><span class="min_points">0</span></span> poeng
+            </span>
+            <div class="description rating_description_value">Ingen resultater</div>
+            <div class="rating_long_description small_description"></div>
+            <span class="rating_id" style="display: none;">blank_2</span>
+              <div class="editing links add_rating_link">
+                <a href="#" class="add_rating_link_after" aria-label="Legg til vurdering"><i class="icon-add icon-Solid"></i></a>
+              </div>
+          </div>
+          </td>
+      </tr></table>
+      <div style="display: none; font-style: italic; font-size: 0.8em; margin: 5px;" class="custom_ratings">
+        Dette området vil benyttes av den som vurderer for å gi kommentarer relatert til dette kriteriet.
+      </div>
+  </td>
+  <td class="nobr points_form">
+    <div class="editing" style="white-space: normal">
+      <span style="white-space: nowrap; font-size: 0.8em">
+          
+            <input
+              type="text"
+              aria-label="Poeng"
+              value="5"
+              class="criterion_points span1 no-margin-bottom"
+            />
+           poeng
+      </span><br />
+    </div>
+    <div class="displaying">
+      <span style="white-space: nowrap;">
+        <span class="criterion_rating_points_holder" style="display: none;">
+          <span class="criterion_rating_points">&nbsp;</span> /
+        </span>
+        <span class="display_criterion_points">5</span> poeng<br />
+      </span>
+    </div>
+    <div class="ignoring">
+      <span> -- </span>
+    </div>
+    <div class="criterion_comments">
+        <a href="#" class="no-hover criterion_comments_link" title="Tilleggskommentarer">
+          <img alt="Tilleggskommentarer" src="https://du11hjcvx0uqb.cloudfront.net/dist/images/rubric_comment-ddae8546ab.png" />
+        </a>
+        <div class="custom_rating" style="display: none;"></div>
+    </div>
+  </td>
+</tr>
+
+  <tr class="summary" style="">
+    <td colspan="4">
+      <div style="float: right;" class="total_points_holder">
+        <span>Totalt antall poeng:
+            <span class="rubric_total">
+              5
+            </span>
+ <span class="assessing">av 5</span>        </span>
+      </div>
+      <div style="float: left;" class="editing">
+      <a href="#" aria-label='Legg til kriterium' class="icon-plus add_criterion_link">Kriterier</a>
+      &nbsp;&nbsp;<a href="#" class="icon-search find_outcome_link outcome">Finn læringsmål</a>
+      </div>
+      <div class="clear"></div>
+    </td>
+  </tr>
+</tbody>
+</table>
+</div>
+<table style="display: none;">
+  <tr id="edit_rubric">
+    <td colspan="4">
+      <form id="edit_rubric_form" class="edit-rubric-form no-margin-bottom">
+        <div class="rubric_custom_ratings" style="">
+          <input type="checkbox" id="rubric_custom_rating" class="rubric_custom_rating" />
+          <label for="rubric_custom_rating">Jeg vil kommentere i fritekst når jeg vurderer studentene</label>
+        </div>
+          <div class="rubric_grading" style="">
+            <input type="checkbox" id="grading_rubric" class="grading_rubric_checkbox" />
+            <label for="grading_rubric">Bruk dette kriteriet i karaktersetting for oppgave</label>
+          </div>
+        <div class="totalling_rubric" style="">
+          <input type="checkbox" id="totalling_rubric" class="totalling_rubric_checkbox" />
+          <label for="totalling_rubric">Skjul totalt resultat for vurderingsresultater</label>
+        </div>
+        <div class="ic-Action-header ic-Action-header--half-margin">
+          <div class="ic-Action-header__Primary">
+            <button type="button" class="Button cancel_button">Avbryt</button>
+            <button type="submit" class="Button Button--primary save_button">Opprett vurderingsveiledning</button>
+          </div>
+        </div>
+      </form>
+    </td>
+  </tr>
+</table>
+
+  
+
+
+          </div>
+        </div>
+        <div id="right-side-wrapper" class="ic-app-main-content__secondary">
+          <aside id="right-side" role="complementary">
+            
+<div id="sidebar_content">
+
+
+</div>
+
+          </aside>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+    <div style="display:none;"><!-- Everything inside of this should always stay hidden -->
+        <div id="page_view_id">81491df2-50ee-4748-8494-7d8efeba676e</div>
+    </div>
+    
+<div id="cant_record_dialog" style="display: none;">
+  <div>
+    For å opprette video- eller lydinnspillinger må datamaskinen din ha et nettkamera. Om du ikke har et nettkamera på datamaskinen din kan du fortsatt spille inn lydmeldinger ved å installere programtillegget Google Video Chat.
+  </div>
+  <div style="text-align: center; font-size: 1.5em; margin: 10px;">
+    <a href="http://www.google.com/chat/video" target="_blank" class="btn">Installer programtillegget for video</a>
+  </div>
+  <div class="links" style="text-align: right; font-size: 0.8em; display: none;">
+    <a href="#" class="cant_record_link">Har du ikke et nettkamera?</a>
+  </div>
+</div>
+  <div id='aria_alerts' class='hide-text affix' role="alert" aria-live="assertive"></div>
+  <div id='StudentTray__Container'></div>
+  <script>
+  INST = {"environment":"production","allowMediaComments":true,"kalturaSettings":{"domain":"eu.nv.instructuremedia.com","resource_domain":"eu.nv.instructuremedia.com","rtmp_domain":"eu.fms-prod.instructuremedia.com","partner_id":"5","subpartner_id":"0","player_ui_conf":"0","kcw_ui_conf":"0","upload_ui_conf":"0","max_file_size_bytes":534773760,"do_analytics":false,"hide_rte_button":false,"js_uploader":true},"googleAnalyticsAccount":"UA-9138420-1","disableScribdPreviews":true,"logPageViews":true,"maxVisibleEditorButtons":3,"editorButtons":[{"name":"Office 365","id":96,"url":"https://office365-dub-prod.instructure.com/lti/rce-content-item","icon_url":"https://office365-dub-prod.instructure.com/images/office365_icon.png","canvas_icon_class":null,"width":900,"height":600},{"name":"Google LTI","id":103,"url":"https://google-drive-lti-dub-prod.instructure.com/lti/rce-content-selection","icon_url":"https://google-drive-lti-dub-prod.instructure.com/assets/google_drive_icon-ba12a17e3e3d7f70f910b17f1b4c0500ff0298ad087a93a6c133ca623c40f0f8.png","canvas_icon_class":null,"width":700,"height":600},{"name":"YouTube","id":229,"url":"https://www.edu-apps.org/lti_public_resources/?tool_id=youtube","icon_url":"https://www.edu-apps.org/assets/lti_public_resources/youtube_icon.png","canvas_icon_class":null,"width":560,"height":600},{"name":"Vimeo","id":230,"url":"https://www.edu-apps.org/lti_public_resources/?tool_id=vimeo","icon_url":"https://www.edu-apps.org/assets/lti_public_resources/vimeo_icon.png","canvas_icon_class":null,"width":560,"height":600},{"name":"Mediasite","id":522,"url":"https://mediasite.usn.no:443/Mediasite/LTI/","icon_url":"https://mediasite.usn.no:443/Mediasite/LTI/client/atom.gif","canvas_icon_class":null,"width":600,"height":600}]};
+  ENV = {"ASSET_HOST":"https://du11hjcvx0uqb.cloudfront.net","active_brand_config_json_url":"https://du11hjcvx0uqb.cloudfront.net/dist/brandable_css/e5d7d1d323f3faf3a614097984eacb3a/variables-750d72b9d3e5d522f965bf904110c132.json","url_to_what_gets_loaded_inside_the_tinymce_editor_css":["https://du11hjcvx0uqb.cloudfront.net/dist/brandable_css/e5d7d1d323f3faf3a614097984eacb3a/variables-750d72b9d3e5d522f965bf904110c132.css","https://du11hjcvx0uqb.cloudfront.net/dist/brandable_css/new_styles_normal_contrast/bundles/what_gets_loaded_inside_the_tinymce_editor-4095a3da4d.css"],"current_user_id":"23388","current_user":{"id":"23388","display_name":"Robert Anholt","avatar_image_url":"https://secure.gravatar.com/avatar/a3778e1dcbd6afc0e3d8770a6aa02aac?s=50\u0026d=https%3A%2F%2Fusn.instructure.com%2Fimages%2Fmessages%2Favatar-50.png","html_url":"https://usn.instructure.com/about/23388"},"current_user_roles":["user","student","observer"],"current_user_disabled_inbox":false,"files_domain":"cluster84-files.instructure.com","DOMAIN_ROOT_ACCOUNT_ID":102310000000000001,"k12":false,"help_link_name":"Help","help_link_icon":"help","use_high_contrast":false,"SETTINGS":{"open_registration":false,"eportfolios_enabled":true,"collapse_global_nav":false,"show_feedback_link":true,"enable_profiles":true},"page_view_update_url":"/page_views/81491df2-50ee-4748-8494-7d8efeba676e?page_view_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpIjoiODE0OTFkZjItNTBlZS00NzQ4LTg0OTQtN2Q4ZWZlYmE2NzZlIiwidSI6MTAyMzEwMDAwMDAwMDIzMzg4LCJjIjoiMjAxNy0xMC0zMFQyMjoyNzo0Ny4yMFoifQ.xrJEAAy4cNchxoMRma2cs7FElv6F5XUEUQii2e0EV-0","context_asset_string":"course_10594","ping_url":"https://usn.instructure.com/api/v1/courses/10594/ping","TIMEZONE":"Europe/Copenhagen","CONTEXT_TIMEZONE":"Europe/Copenhagen","GRAPHQL_ENABLED":false,"LOCALE":"nb","BIGEASY_LOCALE":"nb_NO","FULLCALENDAR_LOCALE":"nb","MOMENT_LOCALE":"nb","RICH_CONTENT_SERVICE_ENABLED":true,"RICH_CONTENT_APP_HOST":"rich-content-dub.inscloudgate.net","RICH_CONTENT_CDN_HOST":"dvgcns7dz7zc.cloudfront.net/rce_service/versions/","RICH_CONTENT_SIDEBAR_SOURCE":"api","JWT":"ZXlKaGJHY2lPaUprYVhJaUxDSmxibU1pT2lKQk1qVTJSME5OSW4wLi5DQWVxcXlHLWtCdFVTcE1iLmVoRUVIRks3RmJpM3ZVdzBrT242bkhidmc0UlRPdEg0emhkNWZXTjExaWFDMWt6b3RoNWo4Y0Q1a0RCYW1vM0pYa0RmMVh1eTIzUm1Tck5CclRfMDdHbS1QdjNpSzFOT1VHZVh6QXhPdWFSeVY2WFdQcWdyUjNrY1c1Vk5ESFIyUHdrbEJtd2Vyb0dMMG5Sa0Fhb3hvU2NaT1A0X1g2bzVraThZblBfdHhHVHhFZ1BLeW13TXFyWEtXMHNMWDZ5MlNfWnI4bVhWTFhRcE1YWlJHN1lzX25iMl9QZ1MwWkZyR3B3a3JULWx6c0NMZXJkTDZya05fLVNBTklTX01xR0ZrSGU4RkRNQ08wek1iVU10aThYLTBVRWt6Wk5URnJtZ2VsMlFuTk9HZFFiMHhaSWFTajUtR1NteFlLQVhreUdqaTFVckFTb21OYW5rUzMtMEQ0QVZnNlF0YkM3M1pBTENxOEZKVm15ZXdSSEhWc0x2MlVBdkhtbXdxbE5wZEd1ZEpwblVqdExISWlUS0N3cXp1SThZU1hEeWFKMEZTNGNxQUJiSG9Wek1PckxzWi0tOEpuam9ZVUl6RGtBY3B6V0RqTmhNN24tQnlNVE5aQU9Jd185QnpHR3VGZDh3dXBwZVdFd0FQRVVyQUo3bFUtekE0S0RCYkVZV2ZhSGMwYTFvY2N4X1dYQ3E3VTJSTlNQYVl1ZTNBSHlxMDZlZGw3c29xd3RmaktrOERiQkM3T1FRMG1ER2l2cXA0S1VHWEZwU01HNmhnU3lqOUdHb3ZCd0o0a3Q2VkpOWERiVzhJZE4ySkFzQWYxdXVfMksxYVZuVVlmWGNGQ2cyZmFqd1NZM1ZZd2RxYm52RkRHYm04TWtqVlVhRHNrcUViV08yWFptcTB4dldURmNKbm9YWUpvQU9hVEdXMGV2N0Y2TTZpNFBCamFQdmJBU2hWT1NhZHBVUWpSTmhqUVU1bnY1bWtrYjZoeWd5OTcxdmpQcXM3YnNOd2hOZ25jZFp1d191b253dzFhOWczQzBTTmJqMkpSbU1TZ3dzaE45ZWFzOUh6V0dYRU15bXNsYnVCQS5mUUw5S21HTU0ya2RwckFKNXF5eU5B","RICH_CONTENT_CAN_UPLOAD_FILES":false,"ROOT_OUTCOME_GROUP":{"id":"1325","title":"WEB1100B-1 17H Webutvikling og HCI","vendor_guid":null,"url":"/api/v1/courses/10594/outcome_groups/1325","subgroups_url":"/api/v1/courses/10594/outcome_groups/1325/subgroups","outcomes_url":"/api/v1/courses/10594/outcome_groups/1325/outcomes","can_edit":false,"import_url":"/api/v1/courses/10594/outcome_groups/1325/import","context_id":"10594","context_type":"Course","description":null},"COURSE_ID":10594,"ASSIGNMENT_ID":7381,"EXTERNAL_TOOLS":[{"id":"103","domain":"google-drive-lti-dub-prod.instructure.com","url":"https://google-drive-lti-dub-prod.instructure.com/lti/course-navigation","consumer_key":"578a7be1-8d6c-4ffa-a791-8d5fdae74973","name":"Google LTI","description":"Allows you to pull in documents from Google Drive to Canvas","created_at":"2017-02-10T13:26:53Z","updated_at":"2017-02-10T13:26:53Z","privacy_level":"name_only","custom_fields":{"account_id":"$Canvas.account.id","assignment_title":"$Canvas.assignment.title","base_url":"$Canvas.api.baseUrl","collaboration_members_url":"$Canvas.api.collaborationMembers.url","domain":"$Canvas.api.domain","group_context_ids":"$Canvas.group.contextIds","masquerading_user_id":"$Canvas.masqueradingUser.userId","membership_service_url":"$ToolProxyBinding.memberships.url","time_zone":"$Person.address.timezone","user_id":"$Canvas.user.id"},"workflow_state":"name_only","vendor_help_link":null,"account_navigation":null,"similarity_detection":null,"assignment_menu":null,"assignment_selection":{"message_type":"ContentItemSelectionRequest","text":"Google Docs Cloud Assignment","url":"https://google-drive-lti-dub-prod.instructure.com/lti/cloud-template-selection","label":"Google Docs Cloud Assignment","selection_width":800,"selection_height":400,"icon_url":"https://google-drive-lti-dub-prod.instructure.com/assets/google_drive_icon-ba12a17e3e3d7f70f910b17f1b4c0500ff0298ad087a93a6c133ca623c40f0f8.png"},"collaboration":{"canvas_icon_class":"icon-lti","icon_url":"https://google-drive-lti-dub-prod.instructure.com/assets/google_drive_icon-ba12a17e3e3d7f70f910b17f1b4c0500ff0298ad087a93a6c133ca623c40f0f8.png","message_type":"ContentItemSelectionRequest","text":"Google Drive","url":"https://google-drive-lti-dub-prod.instructure.com/lti/collaboration-content-selection","label":"Google Drive","selection_width":800,"selection_height":400},"course_assignments_menu":null,"course_home_sub_navigation":null,"course_navigation":{"text":"Google Drive","url":"https://google-drive-lti-dub-prod.instructure.com/lti/course-navigation","label":"Google Drive","selection_width":800,"selection_height":400,"icon_url":"https://google-drive-lti-dub-prod.instructure.com/assets/google_drive_icon-ba12a17e3e3d7f70f910b17f1b4c0500ff0298ad087a93a6c133ca623c40f0f8.png"},"course_settings_sub_navigation":null,"discussion_topic_menu":null,"editor_button":{"icon_url":"https://google-drive-lti-dub-prod.instructure.com/assets/google_drive_icon-ba12a17e3e3d7f70f910b17f1b4c0500ff0298ad087a93a6c133ca623c40f0f8.png","message_type":"ContentItemSelectionRequest","selection_height":600,"selection_width":700,"url":"https://google-drive-lti-dub-prod.instructure.com/lti/rce-content-selection","label":"Google LTI"},"file_menu":null,"global_navigation":null,"homework_submission":{"canvas_icon_class":"icon-lti","icon_url":"https://google-drive-lti-dub-prod.instructure.com/assets/google_drive_icon-ba12a17e3e3d7f70f910b17f1b4c0500ff0298ad087a93a6c133ca623c40f0f8.png","message_type":"ContentItemSelectionRequest","text":"Google Drive","url":"https://google-drive-lti-dub-prod.instructure.com/lti/homework-content-selection","label":"Google Drive","selection_width":800,"selection_height":400},"link_selection":{"enabled":"true","message_type":"ContentItemSelectionRequest","selection_height":600,"selection_width":700,"text":"Google Drive","url":"https://google-drive-lti-dub-prod.instructure.com/lti/module-content-selection","label":"Google Drive","icon_url":"https://google-drive-lti-dub-prod.instructure.com/assets/google_drive_icon-ba12a17e3e3d7f70f910b17f1b4c0500ff0298ad087a93a6c133ca623c40f0f8.png"},"migration_selection":null,"module_menu":null,"post_grades":null,"quiz_menu":null,"resource_selection":null,"tool_configuration":null,"user_navigation":null,"wiki_page_menu":null,"icon_url":"https://google-drive-lti-dub-prod.instructure.com/assets/google_drive_icon-ba12a17e3e3d7f70f910b17f1b4c0500ff0298ad087a93a6c133ca623c40f0f8.png","not_selectable":false},{"id":"96","domain":"office365-dub-prod.instructure.com","url":"https://office365-dub-prod.instructure.com/lti/course-navigation","consumer_key":"55d78d66-efea-4f80-a3f0-7887e632a467","name":"Office 365","description":"Allows you to pull in documents from Office 365 to Canvas","created_at":"2017-02-08T20:24:25Z","updated_at":"2017-02-08T20:24:25Z","privacy_level":"name_only","custom_fields":{"account_id":"$Canvas.account.id","assignment_title":"$Canvas.assignment.title","base_url":"$Canvas.api.baseUrl","collaboration_members_url":"$Canvas.api.collaborationMembers.url","course_id":"$Canvas.course.id","domain":"$Canvas.api.domain","group_context_ids":"$Canvas.group.contextIds","masquerading_user_id":"$Canvas.masqueradingUser.userId","membership_service_url":"$ToolProxyBinding.memberships.url","time_zone":"$Person.address.timezone","user_id":"$Canvas.user.id"},"workflow_state":"name_only","vendor_help_link":null,"account_navigation":null,"similarity_detection":null,"assignment_menu":null,"assignment_selection":{"message_type":"ContentItemSelectionRequest","text":"Office 365 Cloud Assignment","url":"https://office365-dub-prod.instructure.com/lti/cloud-assignment-template","label":"Office 365 Cloud Assignment","selection_width":800,"selection_height":400,"icon_url":"https://office365-dub-prod.instructure.com/images/office365_icon.png"},"collaboration":{"canvas_icon_class":"icon-lti","icon_url":"https://office365-dub-prod.instructure.com/images/office365_icon.png","message_type":"ContentItemSelectionRequest","text":"Office 365","url":"https://office365-dub-prod.instructure.com/lti/collaboration-content-item","label":"Office 365","selection_width":800,"selection_height":400},"course_assignments_menu":null,"course_home_sub_navigation":null,"course_navigation":{"text":"Office 365","url":"https://office365-dub-prod.instructure.com/lti/course-navigation","label":"Office 365","selection_width":800,"selection_height":400,"icon_url":"https://office365-dub-prod.instructure.com/images/office365_icon.png"},"course_settings_sub_navigation":null,"discussion_topic_menu":null,"editor_button":{"icon_url":"https://office365-dub-prod.instructure.com/images/office365_icon.png","message_type":"ContentItemSelectionRequest","selection_height":600,"selection_width":900,"url":"https://office365-dub-prod.instructure.com/lti/rce-content-item","label":"Office 365"},"file_menu":null,"global_navigation":null,"homework_submission":{"canvas_icon_class":"icon-lti","icon_url":"https://office365-dub-prod.instructure.com/images/office365_icon.png","message_type":"ContentItemSelectionRequest","text":"Office 365","url":"https://office365-dub-prod.instructure.com/lti/homework-submission-content-item","label":"Office 365","selection_width":800,"selection_height":400},"link_selection":{"enabled":"true","message_type":"ContentItemSelectionRequest","selection_height":600,"selection_width":900,"text":"Office 365","url":"https://office365-dub-prod.instructure.com/lti/module-content-item","label":"Office 365","icon_url":"https://office365-dub-prod.instructure.com/images/office365_icon.png"},"migration_selection":null,"module_menu":null,"post_grades":null,"quiz_menu":null,"resource_selection":null,"tool_configuration":null,"user_navigation":null,"wiki_page_menu":null,"icon_url":"https://office365-dub-prod.instructure.com/images/office365_icon.png","not_selectable":false},{"id":"228","domain":null,"url":"https://secure.urkund.com/lmsportal/canvas/","consumer_key":"UjjFpkqHkoVQspg6FMU8","name":"Urkund","description":"URKUND","created_at":"2017-03-02T12:55:45Z","updated_at":"2017-09-13T11:38:32Z","privacy_level":"public","custom_fields":{"URKUND_assignment_id":"$Canvas.assignment.id","URKUND_course_id":"$Canvas.course.id"},"workflow_state":"public","vendor_help_link":null,"account_navigation":null,"similarity_detection":null,"assignment_menu":null,"assignment_selection":null,"collaboration":null,"course_assignments_menu":null,"course_home_sub_navigation":null,"course_navigation":{"enabled":"true","url":"https://secure.urkund.com/lmsportal/canvas/AssignmentList","visibility":"admins","label":"Urkund","selection_width":800,"selection_height":400,"icon_url":"http://www.urkund.com/images/Images/URKUND_twitter_icon.gif"},"course_settings_sub_navigation":null,"discussion_topic_menu":null,"editor_button":null,"file_menu":null,"global_navigation":null,"homework_submission":{"enabled":"true","text":"Final submission","url":"https://secure.urkund.com/lmsportal/canvas/","label":"Final submission","selection_width":800,"selection_height":400,"icon_url":"http://www.urkund.com/images/Images/URKUND_twitter_icon.gif"},"link_selection":null,"migration_selection":null,"module_menu":null,"post_grades":null,"quiz_menu":null,"resource_selection":null,"tool_configuration":null,"user_navigation":null,"wiki_page_menu":null,"icon_url":"http://www.urkund.com/images/Images/URKUND_twitter_icon.gif","not_selectable":false}],"SUBMIT_ASSIGNMENT":{"ALLOWED_EXTENSIONS":[],"ID":7381,"GROUP_ID_FOR_USER":2393},"badge_counts":{"submissions":0},"notices":[]};
+</script>
+
+<script src="https://du11hjcvx0uqb.cloudfront.net/dist/webpack-production/navigation_header.bundle-d1d5618e66.js" defer="defer"></script>
+
+
+</div> <!-- #application -->
+</body>
+</html>
