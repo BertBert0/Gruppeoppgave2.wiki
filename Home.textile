@@ -1,0 +1,74 @@
+Generelle krav
+
+I denne oppgaven skal dere arbeide videre med gruppeoppgave 1. Pass på å rett opp i de tingene dere får tilbakemeldinger på fra gruppeoppgave 1.
+Dere skal skrive all CSS- og Javascript- kode på egenhånd. jQuery er det eneste eksterne kodebiblioteket som er tillatt å bruke. Ikke benytt dere av andre biblioteker enn dette. Begrens dere når det gjelder copy-paste kode (ikke mer enn 10 linjer kode).
+Nettstedet skal kjøres på flere enheter (iPhone, Android osv.) og i flere nettlesere (Internet Explorer 9+, Chrome, og Firefox). Sørg for at nettstedet fungerer slik de skal i de forskjellige nettleserne og på de forskjellige enhetene.
+HTML- og CSS- kode skal valideres, og Javascript-kode skal skrives i henhold til konvensjoner (Skikkelig indentering, beskrivende variabelnavn og tilhørende kommentarer til hva koden gjør)
+Responsivt webdesign
+
+De fleste moderne nettsteder må vises korrekt på både desktop, tablets og mobiler (display modes). Visning for de forskjellige typer enhetene (display modes) trigges basert på skjermstørrelse (viewport). Grensene for de forskjellige display modusene er:
+
+Desktop: Skjermbredde > 1024px
+Tablet: Skjermbredde mellom 1024px og 641px
+Mobil: Skjermbredde < 641px
+Krav 1:
+
+Skriv om nettstedet dere har laget i forrige gruppeoppgave ved hjelp av denne strategien: Progressive enhancement. Bruk passende layout-strategi for de forskjellige display modusene. Sørg også for at nettstedets visning er som dere har tiltenkt og er passende for de forskjellige display modusene og skjermstørrelsene.
+
+Web slider
+
+En slider er brukt for å legge til et slideshow på et nettsted. Dette kan være en attraktiv og interaktiv form for visning av innhold. En slider gjør at eierne av nettstedet kan plassere innhold de ønsker å fremheve i slideshowet, og dette plasseres vanligvis på toppen av nettsiden før hovedinnholdet. En slider gjør at brukere raskt og enkelt får tilgang på informasjon som nettstedets eiere anser som å være viktig for de som besøker siden. Slidere kan kjøre slideshow automatisk uten noen form for handling av brukeren ved å skifte slides etter et fast tidsintervall. De kan også respondere til input fra brukere, eksempelvis sveip på mobil, klikk for å vise neste slide. Man kan også legge knapper eller thumbnails som brukere kan klikke på for å vise en valgt slide i slideren.
+
+Litt referansemateriale:
+
+Enkel slider: https://www.w3schools.com/w3css/w3css_slideshow.asp (Lenker til en ekstern side.)Lenker til en ekstern side.
+Avansert slider: http://wowslider.com/css-slider-aqua-flip-demo.html  (Lenker til en ekstern side.)Lenker til en ekstern side.
+Krav 2:
+
+Lag en slider for nettstedet deres. Du kan velge å plassere slideren på en av følgende to måter:
+
+Kombiner slideren med en av deres eksisterende nettsider
+Lage en nytt nettside for slideren
+Slideren skal kun være synlig for Desktop-modus. Dere må med andre ord gjemme/deaktivere den for Tablet- og Mobil- modus.
+
+Geolokasjon
+
+Geolokasjon er prosessen med å identifisere den geografiske lokasjonen til en enhet eller datamaskin. The Geolocation API definerer et høynivå grensesnitt til lokasjonsinformasjon assosiert med den enheten som er vert (host) for implementasjonen, slik som lengde- og breddegrader. W3C Geolocation API er World Wibe Web Consortium (W3C) sitt arbeid med å standardisere et grensesnitt for å ta imot/hente geografisk lokasjonsinformasjon.
+
+Lesestoff og instruks for implementering:
+
+https://www.w3.org/TR/geolocation-API/  (Lenker til en ekstern side.)Lenker til en ekstern side.
+Krav 3:
+
+Skriv deres egen Javascript funksjon for å aksessere Geolocation API-et. Demonstrer bruk av geolokasjon, for eksempel, legg til et kart et passende sted på nettstedet deres.
+
+Deployment package
+
+Nettstedet deres vil bli vist og demonstrert i kurs-portfolioen. Dere må skrive en A4 side i en fil navngitt Readme.txt. Denne filen skal beskrive følgende:
+
+Prosjektbeskrivelse: Hva slags firma er dette, og hva er tjenesten/produktet de leverer.
+Utviklere: Fullt nav på alle gruppedeltagere
+Web design: Hvordan designet dere nettstedet? Hvilke prinsipper (arbeidsmetodikk) arbeidet dere etter? Hvordan implementerte dere løsningene?
+Teknologi brukt for implementasjon: F.eks Javascript, jQuery, CSS3 og HTML5
+Dere skal også lage et kort videoklipp som introduserer nettstedet deres. Dere må ha med hva nettstedet gjør, og gå gjennom forskjellige deler av den. Med andre ord, hvordan skal nettstedet brukes. Dere er i stand til å lage noe som er mye bedre enn dette:
+
+https://www.youtube.com/watch?v=A0Pu6coG6ug  (Lenker til en ekstern side.)Lenker til en ekstern side.
+
+
+Maks lengde på videoklippet er 30 sekunder. Last det opp på YouTube og legg inn lenke til klippet i Readme.txt dokumentet.
+
+Alt materiale (Readme- dokumentet, html-filene, CSS-filene, javascript-filene, bilder og annet materiale) skal komprimeres i en .zip fil. Navngi filen på dette viset: GroupXXl.zip (eksempelvis Gruop06.zip). Det er mulig at dere får redusert karakter dersom dere ikke etterfølger kravene over.
+
+ 
+
+Vurderingskriterier
+
+Prosjektet vurderes ut i fra forskjellige kriterier. Utmerket utførelse av punktene under gjør at gruppen vil få maksimal uttelling for de gitte kriteriene.
+
+Kode er skrevet etter normer (best practices) for de forskjellige språkene.
+Nettstedets visning er som tiltenkt på forskjellige enheter og i forskjellige nettlesere
+Web slider er implementert
+Geolokasjon er implementert
+Web design prinsipper er fulgt
+Deployment package er som beskrevet
+Look and feel
